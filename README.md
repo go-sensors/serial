@@ -1,5 +1,7 @@
 # go-sensors/serial
 
+> As of 2026-12-31, this library is no longer maintained on GitHub. Further development is continued at https://codeberg.org/go-sensors/serial
+
 Go library for providing serial port connectivity to sensors using the popular [tarm/serial] package.
 
 [tarm/serial]: https://github.com/tarm/serial
